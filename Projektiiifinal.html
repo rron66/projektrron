@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Pizza Napoli – authentic wood‑fired pizza in the heart of the city. Open daily 11am–10pm. View our menu and order online .">
+    <meta name="keywords" content="pizza, italian restaurant, wood fired pizza, Napoli">
+    <title>Pizza Napoli | Authentic Italian Pizza</title>
+   <link rel="stylesheet" href="PROJEKTIIIFINAL.CSS">
+   <style>
+        
+        @media (max-width: 700px) {
+            body { font-size: 16px; }  
+            h1 { font-size: 2rem; }
+            h2 { font-size: 1.6rem; }
+            .nav-links a { padding: 0.3rem 0.8rem; font-size: 0.9rem; }
+        }
+       
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="container">
+        <div class="nav-links">
+            <a href="#home">🍕 Home</a>
+            <a href="#menu">📋 Menu</a>
+            <a href="#order">📝 Order Online</a>
+            <a href="#confirm">✅ Confirmation</a>
+        </div>
+    </div>
+</nav>
+
+<main class="container">
+
+   
+    <section id="home">
+        <div class="hero">
+            <h1>Pizza Napoli</h1>
+            <p>Authentic wood‑fired pizza • Family recipe since 1982</p>
+            <div class="hours-badge">
+                🕐 Open daily: 11:00 AM – 10:00 PM
+            </div>
+        </div>
+
+        <h2>Welcome to our pizzeria</h2>
+        <p>We serve classic Neapolitan pizzas, fresh salads, and Italian desserts. Our dough is made daily and cooked in a traditional wood-fired oven. You can see our full menu below, then fill out the order form to simulate a takeaway or delivery order.</p>
+        <ul>
+            <li>🍅 100% San Marzano tomatoes</li>
+            <li>🧀 Fresh mozzarella from local dairies</li>
+            <li>🌿 Organic basil & extra virgin olive oil</li>
+        </ul>
+        <p><strong>Call us:</strong> 044-111-111 &nbsp;|&nbsp; <strong>Address:</strong> 42 Evergreen Terrace</p>
+    </section>
+
+    
+    <section id="menu">
+        <h2>🍕 Our Signature Menu</h2>
+        <div class="menu-grid">
+            <!-- Margherita -->
+            <div class="menu-card">
+                <h3>Margherita Pizza</h3>
+                <p>Tomato sauce, fresh mozzarella, basil, EVOO</p>
+                <div class="price"> €12.99</div>
+                <button aria-label="Add Margherita to order">+ Add to Order</button>
+                
+            </div>
+            <!-- Pepperoni -->
+            <div class="menu-card">
+                <h3>Pepperoni Classico</h3>
+                <p>Pepperoni, mozzarella, oregano, tomato sauce</p>
+                <div class="price"> €14.99</div>
+                <button>+ Add to Order</button>
+            </div>
+            <!-- Veggie -->
+            <div class="menu-card">
+                <h3>Garden Veggie</h3>
+                <p>Mushrooms, bell peppers, red onions, olives, feta</p>
+                <div class="price"> €13.99</div>
+                <button>+ Add to Order</button>
+            </div>
+            <!-- BBQ Chicken -->
+            <div class="menu-card">
+                <h3>BBQ Chicken</h3>
+                <p>Grilled chicken, BBQ sauce, red onion, cilantro</p>
+                <div class="price"> €15.99</div>
+                <button>+ Add to Order</button>
+            </div>
+            <!-- Garlic Knots -->
+            <div class="menu-card">
+                <h3>Garlic Knots (6pc)</h3>
+                <p>Butter, garlic, parsley, served with marinara</p>
+                <div class="price"> €5.49</div>
+                <button>+ Add to Order</button>
+            </div>
+            <!-- Caprese Salad -->
+            <div class="menu-card">
+                <h3>Caprese Salad</h3>
+                <p>Tomato, fresh mozzarella, basil, balsamic glaze</p>
+                <div class="price"> €8.99</div>
+                <button>+ Add to Order</button>
+            </div>
+            <!-- Italian Soda -->
+            <div class="menu-card">
+                <h3>Italian Soda</h3>
+                <p>Blood orange, lemon, or wild berry (12oz can)</p>
+                <div class="price"> €2.99</div>
+                <button>+ Add to Order</button>
+            </div>
+            <!-- Nutella Calzone -->
+            <div class="menu-card">
+                <h3>Nutella Calzone</h3>
+                <p>Sweet calzone with Nutella & powdered sugar</p>
+                <div class="price"> €6.99</div>
+                <button>+ Add to Order</button>
+            </div>
+        </div>
+        <p><em>* All pizzas are 12 inches. Gluten‑free crust available (+$2).</em></p>
+    </section>
+
+   
+    <section id="order">
+        <h2>📝 Online Order </h2>
+        <div class="order-form">
+            <form action="#" method="get">
+                <div class="form-group">
+                    <label for="name">Full name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Address (or "Pickup")</label>
+                    <input type="text" id="address" name="address" placeholder="Street, city, or 'Pickup'">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="items">Select your items (example)</label>
+                    <textarea id="items" name="items" rows="4" placeholder="Example: 1x Margherita, 2x Garlic Knots, 1x Italian Soda"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Special instructions</label>
+                    <textarea id="notes" name="notes" rows="2" placeholder="No onions, extra cheese, etc."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">📞 Simulate Order </button>
+            </form>
+            <div class="static-note">
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="confirm">
+        <h2>✅ Order Confirmation</h2>
+        <div class="confirm-box">
+            <h3>Thank you for choosing Pizza Napoli!</h3>
+            <p><strong>Your order will be ready in 20–30 minutes.</strong> </p>
+            <p>📍 Pickup address: 42 Evergreen Terrace<br>
+            📞 If you have questions, call 044-111-111.<br>
+            🕐 Our kitchen is open until 10pm daily.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+    </div>
+    <p>🕐 Mon–Sun 11:00 – 22:00 | 📞 044-111-111 | 📍 42 Evergreen Terrace</p>
+    <p>© 2025 Pizza Napoli – Authentic Italian taste</p>
+    <p style="font-size: 0.8rem;">* Demo website – no real transactions</p>
+</footer>
+
+
+
+</body>
+</html>
